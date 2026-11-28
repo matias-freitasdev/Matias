@@ -20,7 +20,7 @@
 
 ## About
 
-Backend developer focused on **Python** and **FastAPI**, with hands-on study in **Java (Spring Boot)** and **Rust**.
+Backend developer focused on **Python** and **FastAPI**.
 
 I like turning business rules into clean, modular backend architectures—separating routes, schemas, services, repositories, and database models—while paying close attention to security, performance, and data integrity.
 
@@ -28,7 +28,7 @@ I like turning business rules into clean, modular backend architectures—separa
 - **APIs & Architecture:** RESTful design, layered architecture, dependency injection, and custom error handling
 - **Auth & Security:** JWT authentication, Argon2 password hashing, and rate limiting
 - **Databases:** Relational modeling, migrations, transactions, and sync/async ORM queries
-- **Quality & Ops:** Load testing, containerization with Docker, and cloud deployment
+- **Quality & Ops:** Containerization with Docker and cloud deployment
 
 ---
 
@@ -39,18 +39,13 @@ I like turning business rules into clean, modular backend architectures—separa
   <img src="https://skillicons.dev/icons?i=python,fastapi,sqlalchemy,postgres,sqlite" height="42" alt="Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite" />
 </p>
 
-### Exploring &amp; Studying
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,rust" height="42" alt="Java, Spring, Rust" />
-</p>
-
 ### Infrastructure &amp; Workflow
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,idea" height="42" alt="Linux, Docker, Git, GitHub, VS Code, IntelliJ IDEA" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode" height="42" alt="Linux, Docker, Git, GitHub, VS Code" />
 </p>
 
 ### Libraries &amp; Tooling
-`Pydantic` · `SQLModel` · `PyJWT` · `Argon2` · `slowapi` · `httpx` · `requests` · `Locust` · `Docker Compose`
+`Pydantic` · `SQLModel` · `PyJWT` · `Argon2` · `slowapi`
 
 ---
 
